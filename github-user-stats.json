@@ -9,12 +9,12 @@
   "twitterUsername": null,
   "websiteUrl": null,
   "createdAt": "2021-03-02T01:17:21Z",
-  "repoViews": 2507,
-  "linesOfCodeChanged": 221263,
-  "linesAdded": 132822,
-  "linesDeleted": 88441,
-  "commitCount": 2287,
-  "totalCommits": 3271,
+  "repoViews": 2550,
+  "linesOfCodeChanged": 221569,
+  "linesAdded": 132969,
+  "linesDeleted": 88600,
+  "commitCount": 2291,
+  "totalCommits": 3275,
   "totalPullRequests": 101,
   "totalPullRequestReviews": 0,
   "codeByteTotal": 38388246,
@@ -165,21 +165,21 @@
     }
   ],
   "forkCount": 2,
-  "starCount": 80,
+  "starCount": 81,
   "starsGiven": 4,
   "followers": 12,
   "following": 8,
   "repositoriesContributedTo": 0,
   "discussionsStarted": 0,
   "discussionsAnswered": 2,
-  "totalContributions": 3430,
+  "totalContributions": 3434,
   "contributionStats": {
     "longestStreak": 487,
-    "currentStreak": 0,
+    "currentStreak": 1,
     "mostActiveDay": "Friday",
-    "averagePerDay": 1.62,
-    "averagePerWeek": 11.37,
-    "averagePerMonth": 48.72,
+    "averagePerDay": 1.63,
+    "averagePerWeek": 11.38,
+    "averagePerMonth": 48.78,
     "monthlyBreakdown": [
       {
         "month": "2021-03",
@@ -459,7 +459,7 @@
       },
       {
         "month": "2026-12",
-        "contributions": 24
+        "contributions": 28
       }
     ],
     "yearlyBreakdown": [
@@ -485,7 +485,7 @@
       },
       {
         "year": "2026",
-        "contributions": 1756
+        "contributions": 1760
       }
     ],
     "peakDay": {
@@ -503,7 +503,7 @@
     "activeRepos": 31,
     "reposWithStars": 30,
     "reposCreatedThisYear": 19,
-    "averageStarsPerRepo": 1.57
+    "averageStarsPerRepo": 1.58
   },
   "computedStats": {
     "totalRepos": 53,
@@ -515,7 +515,7 @@
     "activeRepos": 31,
     "reposWithStars": 30,
     "reposCreatedThisYear": 19,
-    "averageStarsPerRepo": 1.57,
+    "averageStarsPerRepo": 1.58,
     "languageCount": 24,
     "primaryLanguage": "C#",
     "primaryLanguageThisYear": "TypeScript",
@@ -696,23 +696,23 @@
       "the-outlast-trials",
       "webapp"
     ],
-    "contributionsThisYear": 1756,
+    "contributionsThisYear": 1760,
     "contributionsLastYear": 1367,
-    "yearOverYearGrowth": 28.46,
+    "yearOverYearGrowth": 28.75,
     "mostProductiveMonth": {
       "month": "2025-08",
       "contributions": 476
     }
   },
   "contributionsCollection": {
-    "totalCommitContributions": 3271,
+    "totalCommitContributions": 3275,
     "restrictedContributionsCount": 0,
     "totalIssueContributions": 1,
     "totalRepositoryContributions": 52,
     "totalPullRequestContributions": 101,
     "totalPullRequestReviewContributions": 0,
     "contributionCalendar": {
-      "totalContributions": 3430,
+      "totalContributions": 3434,
       "weeks": [
         {
           "contributionDays": [
@@ -10381,7 +10381,7 @@
               "date": "2026-12-07"
             },
             {
-              "contributionCount": 0,
+              "contributionCount": 4,
               "date": "2026-12-08"
             }
           ]
@@ -10463,6 +10463,24 @@
       "createdAt": "2023-08-29T05:45:26Z"
     },
     {
+      "name": "SystemPersist_UIPlugin",
+      "nameWithOwner": "antoniomalheirs/SystemPersist_UIPlugin",
+      "description": "A KernelSU / KernelSU Next and Magisk-compatible module designed for HyperOS. It replaces the system’s Notification Panel, Quick Settings, and persist configurations with modified versions to enable advanced customization and behavior enhancements. Ideal for users seeking deeper UI modifications without altering the system partition.",
+      "stars": 3,
+      "forks": 0,
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": false,
+      "primaryLanguage": "Shell",
+      "topics": [
+        "kernelsu-module",
+        "kernelsu-next",
+        "magisk-module"
+      ],
+      "updatedAt": "2026-12-08T06:41:44Z",
+      "createdAt": "2024-10-26T04:47:22Z"
+    },
+    {
       "name": "Windows10-11-Reverse_Shell",
       "nameWithOwner": "antoniomalheirs/Windows10-11-Reverse_Shell",
       "description": "This repository contains a set of penetration testing scripts designed strictly for educational and research purposes. It includes batch-based automation for file system manipulation (folder deletion), process termination, and the creation of reverse shells on Windows environments",
@@ -10516,24 +10534,6 @@
       "createdAt": "2024-01-11T06:42:21Z"
     },
     {
-      "name": "SystemPersist_UIPlugin",
-      "nameWithOwner": "antoniomalheirs/SystemPersist_UIPlugin",
-      "description": "A KernelSU / KernelSU Next and Magisk-compatible module designed for HyperOS. It replaces the system’s Notification Panel, Quick Settings, and persist configurations with modified versions to enable advanced customization and behavior enhancements. Ideal for users seeking deeper UI modifications without altering the system partition.",
-      "stars": 2,
-      "forks": 0,
-      "isArchived": false,
-      "isFork": false,
-      "isPrivate": false,
-      "primaryLanguage": "Shell",
-      "topics": [
-        "kernelsu-module",
-        "kernelsu-next",
-        "magisk-module"
-      ],
-      "updatedAt": "2026-07-14T18:42:56Z",
-      "createdAt": "2024-10-26T04:47:22Z"
-    },
-    {
       "name": "Unreal_4.27_3D_Mesh_And_Texture_Injector",
       "nameWithOwner": "antoniomalheirs/Unreal_4.27_3D_Mesh_And_Texture_Injector",
       "description": null,
@@ -10564,9 +10564,9 @@
   ],
   "closedIssues": 1,
   "openIssues": 0,
-  "fetchedAt": 1796690607132,
+  "fetchedAt": 1796769309573,
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T00:43:27.132Z",
+  "generatedAt": "2026-12-08T22:35:09.573Z",
   "profile": {
     "name": "Antônio Malheiros",
     "login": "antoniomalheirs",
@@ -10582,15 +10582,15 @@
     "following": 8
   },
   "profileContributions": {
-    "totalContributions": 3430,
-    "totalCommitContributions": 3271,
+    "totalContributions": 3434,
+    "totalCommitContributions": 3275,
     "restrictedContributionsCount": 0,
     "totalIssueContributions": 1,
     "totalRepositoryContributions": 52,
     "totalPullRequestContributions": 101,
     "totalPullRequestReviewContributions": 0,
     "contributionCalendar": {
-      "totalContributions": 3430,
+      "totalContributions": 3434,
       "weeks": [
         {
           "contributionDays": [
@@ -20259,7 +20259,7 @@
               "date": "2026-12-07"
             },
             {
-              "contributionCount": 0,
+              "contributionCount": 4,
               "date": "2026-12-08"
             }
           ]
@@ -20268,11 +20268,11 @@
     },
     "stats": {
       "longestStreak": 487,
-      "currentStreak": 0,
+      "currentStreak": 1,
       "mostActiveDay": "Friday",
-      "averagePerDay": 1.62,
-      "averagePerWeek": 11.37,
-      "averagePerMonth": 48.72,
+      "averagePerDay": 1.63,
+      "averagePerWeek": 11.38,
+      "averagePerMonth": 48.78,
       "monthlyBreakdown": [
         {
           "month": "2021-03",
@@ -20552,7 +20552,7 @@
         },
         {
           "month": "2026-12",
-          "contributions": 24
+          "contributions": 28
         }
       ],
       "yearlyBreakdown": [
@@ -20578,7 +20578,7 @@
         },
         {
           "year": "2026",
-          "contributions": 1756
+          "contributions": 1760
         }
       ],
       "peakDay": {
@@ -20604,7 +20604,7 @@
         "nameWithOwner": "antoniomalheirs/antoniomalheirs",
         "owner": "antoniomalheirs",
         "counts": {
-          "commits": 2206,
+          "commits": 2210,
           "issues": 0,
           "pullRequests": 0,
           "pullRequestReviews": 0,
@@ -21150,7 +21150,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOJ-ZpuA",
@@ -21167,8 +21167,8 @@
       "viewerPermission": "ADMIN",
       "createdAt": "2023-07-22T07:31:09Z",
       "updatedAt": "2026-11-11T19:51:09Z",
-      "pushedAt": "2026-12-06T20:45:45Z",
-      "defaultBranchOid": "8ad58e81a3a22029a9712f5b9629cf2aaf74ad1f",
+      "pushedAt": "2026-12-08T02:14:55Z",
+      "defaultBranchOid": "844afd1ef891ecfe5d0a2847e051419e32a56eea",
       "stars": 2,
       "forks": 0,
       "primaryLanguage": "TypeScript",
@@ -21209,13 +21209,13 @@
         "owned"
       ],
       "contributionCounts": {
-        "commits": 2206,
+        "commits": 2210,
         "issues": 0,
         "pullRequests": 0,
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOKVzY6Q",
@@ -21259,7 +21259,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690584177
+      "metadataFetchedAt": 1796769285517
     },
     {
       "id": "R_kgDOJ6-mNg",
@@ -21306,7 +21306,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690588533
+      "metadataFetchedAt": 1796769289813
     },
     {
       "id": "R_kgDOJ8t5fA",
@@ -21353,7 +21353,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690588533
+      "metadataFetchedAt": 1796769289813
     },
     {
       "id": "R_kgDOND65Nw",
@@ -21407,7 +21407,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOPt0v-g",
@@ -21463,7 +21463,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOKDQ6Ow",
@@ -21507,7 +21507,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690584177
+      "metadataFetchedAt": 1796769285517
     },
     {
       "id": "R_kgDOPZuplQ",
@@ -21555,7 +21555,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690588533
+      "metadataFetchedAt": 1796769289813
     },
     {
       "id": "R_kgDOLDccIg",
@@ -21615,7 +21615,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOK_Ufjg",
@@ -21663,7 +21663,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOPg7HAA",
@@ -21717,7 +21717,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOLWqWhw",
@@ -21767,7 +21767,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690585046
+      "metadataFetchedAt": 1796769286587
     },
     {
       "id": "R_kgDORpzBKA",
@@ -21823,7 +21823,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOJ7xvEg",
@@ -21867,7 +21867,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690584177
+      "metadataFetchedAt": 1796769285517
     },
     {
       "id": "R_kgDOKMuhmg",
@@ -21945,7 +21945,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDORNSnqA",
@@ -21993,7 +21993,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDORNf4iw",
@@ -22053,7 +22053,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOJ7WO2w",
@@ -22100,7 +22100,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690584177
+      "metadataFetchedAt": 1796769285517
     },
     {
       "id": "R_kgDOTiqpPw",
@@ -22186,7 +22186,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOKNmj_g",
@@ -22230,7 +22230,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690584177
+      "metadataFetchedAt": 1796769285517
     },
     {
       "id": "R_kgDOKzTGUg",
@@ -22274,7 +22274,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690584177
+      "metadataFetchedAt": 1796769285517
     },
     {
       "id": "R_kgDOLlka5Q",
@@ -22321,7 +22321,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690588533
+      "metadataFetchedAt": 1796769289813
     },
     {
       "id": "R_kgDORPMM2g",
@@ -22381,7 +22381,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOKDOkjA",
@@ -22425,7 +22425,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690584177
+      "metadataFetchedAt": 1796769285517
     },
     {
       "id": "R_kgDOTdBBEw",
@@ -22475,7 +22475,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDORQn0Jw",
@@ -22519,7 +22519,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDORghEow",
@@ -22587,7 +22587,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOSMvhbw",
@@ -22631,7 +22631,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOTpEREA",
@@ -22672,7 +22672,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOTqfH4Q",
@@ -22713,7 +22713,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDORhTR_A",
@@ -22757,7 +22757,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOKj58BQ",
@@ -22801,7 +22801,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690584177
+      "metadataFetchedAt": 1796769285517
     },
     {
       "id": "R_kgDOJ7aqhw",
@@ -22845,7 +22845,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690584177
+      "metadataFetchedAt": 1796769285517
     },
     {
       "id": "R_kgDORlsAag",
@@ -22901,7 +22901,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOKGaz1g",
@@ -22945,7 +22945,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690584177
+      "metadataFetchedAt": 1796769285517
     },
     {
       "id": "R_kgDOM_wOBg",
@@ -22999,7 +22999,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDONGESeA",
@@ -23015,10 +23015,10 @@
       "visibility": "PUBLIC",
       "viewerPermission": "ADMIN",
       "createdAt": "2024-10-26T04:47:22Z",
-      "updatedAt": "2026-07-14T18:42:56Z",
+      "updatedAt": "2026-12-08T06:41:44Z",
       "pushedAt": "2026-07-14T18:42:50Z",
       "defaultBranchOid": "9e87b7c9ab5d6cb37c0f15087a298f46e9fa3607",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "primaryLanguage": "Shell",
       "topics": [
@@ -23053,7 +23053,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOKVXCww",
@@ -23145,7 +23145,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690584177
+      "metadataFetchedAt": 1796769285517
     },
     {
       "id": "R_kgDOUAMWTA",
@@ -23195,7 +23195,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690590377
+      "metadataFetchedAt": 1796769291813
     },
     {
       "id": "R_kgDOPQmnvQ",
@@ -23243,11 +23243,11 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796690588533
+      "metadataFetchedAt": 1796769289813
     }
   ],
   "repoMetrics": {
-    "starCount": 80,
+    "starCount": 81,
     "forkCount": 2,
     "codeByteTotal": 38388246,
     "topLanguages": [
@@ -23479,17 +23479,17 @@
       }
     ],
     "contributorStats": {
-      "totalCommits": 2287,
-      "linesAdded": 132822,
-      "linesDeleted": 88441,
-      "linesOfCodeChanged": 221263,
+      "totalCommits": 2291,
+      "linesAdded": 132969,
+      "linesDeleted": 88600,
+      "linesOfCodeChanged": 221569,
       "reposCompleted": 9,
       "reposPending": 0,
       "reposFailed": 32
     },
     "traffic": {
-      "repoViews": 2507,
-      "repoViewUniques": 1131,
+      "repoViews": 2550,
+      "repoViewUniques": 1153,
       "reposCompleted": 41,
       "reposPending": 0,
       "reposFailed": 0
@@ -23504,7 +23504,7 @@
       "activeRepos": 31,
       "reposWithStars": 30,
       "reposCreatedThisYear": 19,
-      "averageStarsPerRepo": 1.57
+      "averageStarsPerRepo": 1.58
     },
     "computedStats": {
       "totalRepos": 53,
@@ -23516,7 +23516,7 @@
       "activeRepos": 31,
       "reposWithStars": 30,
       "reposCreatedThisYear": 19,
-      "averageStarsPerRepo": 1.57,
+      "averageStarsPerRepo": 1.58,
       "languageCount": 24,
       "primaryLanguage": "C#",
       "primaryLanguageThisYear": "TypeScript",
@@ -23697,9 +23697,9 @@
         "the-outlast-trials",
         "webapp"
       ],
-      "contributionsThisYear": 1756,
+      "contributionsThisYear": 1760,
       "contributionsLastYear": 1367,
-      "yearOverYearGrowth": 28.46,
+      "yearOverYearGrowth": 28.75,
       "mostProductiveMonth": {
         "month": "2025-08",
         "contributions": 476
@@ -23710,8 +23710,8 @@
     "readmeSummary": {
       "name": "Antônio Malheiros",
       "username": "antoniomalheirs",
-      "totalContributions": 3430,
-      "currentStreak": 0,
+      "totalContributions": 3434,
+      "currentStreak": 1,
       "longestStreak": 487,
       "topLanguages": [
         {
@@ -23745,10 +23745,10 @@
           "percentage": 1.25
         }
       ],
-      "starsReceived": 80,
+      "starsReceived": 81,
       "forksReceived": 2,
       "activeRepos": 31,
-      "refreshedAt": "2026-12-08T00:43:27.132Z",
+      "refreshedAt": "2026-12-08T22:35:09.573Z",
       "complete": false
     },
     "cards": [
@@ -23760,7 +23760,7 @@
       {
         "id": "current-streak",
         "label": "Current streak",
-        "value": "0 days"
+        "value": "1 days"
       },
       {
         "id": "languages",
@@ -23776,7 +23776,7 @@
       {
         "id": "stars",
         "label": "Stars received",
-        "value": "80"
+        "value": "81"
       }
     ],
     "timeline": [
@@ -23802,7 +23802,7 @@
       },
       {
         "period": "2026",
-        "contributions": 1756
+        "contributions": 1760
       }
     ],
     "highlights": [
@@ -23862,9 +23862,9 @@
     "redactedOptionalMetrics": 0
   },
   "collectionStatus": {
-    "startedAt": 1796690578657,
-    "finishedAt": 1796690607132,
-    "durationMs": 28475,
+    "startedAt": 1796769280030,
+    "finishedAt": 1796769309573,
+    "durationMs": 29543,
     "coreComplete": true,
     "complete": false,
     "cache": {
@@ -23885,15 +23885,15 @@
     "rateLimit": {
       "graphql": {
         "limit": 5000,
-        "remaining": 4983,
-        "used": 17,
-        "resetAt": "2026-12-08T01:42:58Z"
+        "remaining": 4980,
+        "used": 20,
+        "resetAt": "2026-12-08T23:34:40Z"
       },
       "rest": {
         "limit": 5000,
-        "remaining": 4949,
-        "used": 51,
-        "resetAt": "2026-12-08T01:43:22.000Z"
+        "remaining": 4950,
+        "used": 50,
+        "resetAt": "2026-12-08T23:35:04.000Z"
       }
     },
     "warnings": [
@@ -23913,12 +23913,12 @@
     "twitterUsername": null,
     "websiteUrl": null,
     "createdAt": "2021-03-02T01:17:21Z",
-    "repoViews": 2507,
-    "linesOfCodeChanged": 221263,
-    "linesAdded": 132822,
-    "linesDeleted": 88441,
-    "commitCount": 2287,
-    "totalCommits": 3271,
+    "repoViews": 2550,
+    "linesOfCodeChanged": 221569,
+    "linesAdded": 132969,
+    "linesDeleted": 88600,
+    "commitCount": 2291,
+    "totalCommits": 3275,
     "totalPullRequests": 101,
     "totalPullRequestReviews": 0,
     "codeByteTotal": 38388246,
@@ -24069,21 +24069,21 @@
       }
     ],
     "forkCount": 2,
-    "starCount": 80,
+    "starCount": 81,
     "starsGiven": 4,
     "followers": 12,
     "following": 8,
     "repositoriesContributedTo": 0,
     "discussionsStarted": 0,
     "discussionsAnswered": 2,
-    "totalContributions": 3430,
+    "totalContributions": 3434,
     "contributionStats": {
       "longestStreak": 487,
-      "currentStreak": 0,
+      "currentStreak": 1,
       "mostActiveDay": "Friday",
-      "averagePerDay": 1.62,
-      "averagePerWeek": 11.37,
-      "averagePerMonth": 48.72,
+      "averagePerDay": 1.63,
+      "averagePerWeek": 11.38,
+      "averagePerMonth": 48.78,
       "monthlyBreakdown": [
         {
           "month": "2021-03",
@@ -24363,7 +24363,7 @@
         },
         {
           "month": "2026-12",
-          "contributions": 24
+          "contributions": 28
         }
       ],
       "yearlyBreakdown": [
@@ -24389,7 +24389,7 @@
         },
         {
           "year": "2026",
-          "contributions": 1756
+          "contributions": 1760
         }
       ],
       "peakDay": {
@@ -24407,7 +24407,7 @@
       "activeRepos": 31,
       "reposWithStars": 30,
       "reposCreatedThisYear": 19,
-      "averageStarsPerRepo": 1.57
+      "averageStarsPerRepo": 1.58
     },
     "computedStats": {
       "totalRepos": 53,
@@ -24419,7 +24419,7 @@
       "activeRepos": 31,
       "reposWithStars": 30,
       "reposCreatedThisYear": 19,
-      "averageStarsPerRepo": 1.57,
+      "averageStarsPerRepo": 1.58,
       "languageCount": 24,
       "primaryLanguage": "C#",
       "primaryLanguageThisYear": "TypeScript",
@@ -24600,23 +24600,23 @@
         "the-outlast-trials",
         "webapp"
       ],
-      "contributionsThisYear": 1756,
+      "contributionsThisYear": 1760,
       "contributionsLastYear": 1367,
-      "yearOverYearGrowth": 28.46,
+      "yearOverYearGrowth": 28.75,
       "mostProductiveMonth": {
         "month": "2025-08",
         "contributions": 476
       }
     },
     "contributionsCollection": {
-      "totalCommitContributions": 3271,
+      "totalCommitContributions": 3275,
       "restrictedContributionsCount": 0,
       "totalIssueContributions": 1,
       "totalRepositoryContributions": 52,
       "totalPullRequestContributions": 101,
       "totalPullRequestReviewContributions": 0,
       "contributionCalendar": {
-        "totalContributions": 3430,
+        "totalContributions": 3434,
         "weeks": [
           {
             "contributionDays": [
@@ -34285,7 +34285,7 @@
                 "date": "2026-12-07"
               },
               {
-                "contributionCount": 0,
+                "contributionCount": 4,
                 "date": "2026-12-08"
               }
             ]
@@ -34367,6 +34367,24 @@
         "createdAt": "2023-08-29T05:45:26Z"
       },
       {
+        "name": "SystemPersist_UIPlugin",
+        "nameWithOwner": "antoniomalheirs/SystemPersist_UIPlugin",
+        "description": "A KernelSU / KernelSU Next and Magisk-compatible module designed for HyperOS. It replaces the system’s Notification Panel, Quick Settings, and persist configurations with modified versions to enable advanced customization and behavior enhancements. Ideal for users seeking deeper UI modifications without altering the system partition.",
+        "stars": 3,
+        "forks": 0,
+        "isArchived": false,
+        "isFork": false,
+        "isPrivate": false,
+        "primaryLanguage": "Shell",
+        "topics": [
+          "kernelsu-module",
+          "kernelsu-next",
+          "magisk-module"
+        ],
+        "updatedAt": "2026-12-08T06:41:44Z",
+        "createdAt": "2024-10-26T04:47:22Z"
+      },
+      {
         "name": "Windows10-11-Reverse_Shell",
         "nameWithOwner": "antoniomalheirs/Windows10-11-Reverse_Shell",
         "description": "This repository contains a set of penetration testing scripts designed strictly for educational and research purposes. It includes batch-based automation for file system manipulation (folder deletion), process termination, and the creation of reverse shells on Windows environments",
@@ -34420,24 +34438,6 @@
         "createdAt": "2024-01-11T06:42:21Z"
       },
       {
-        "name": "SystemPersist_UIPlugin",
-        "nameWithOwner": "antoniomalheirs/SystemPersist_UIPlugin",
-        "description": "A KernelSU / KernelSU Next and Magisk-compatible module designed for HyperOS. It replaces the system’s Notification Panel, Quick Settings, and persist configurations with modified versions to enable advanced customization and behavior enhancements. Ideal for users seeking deeper UI modifications without altering the system partition.",
-        "stars": 2,
-        "forks": 0,
-        "isArchived": false,
-        "isFork": false,
-        "isPrivate": false,
-        "primaryLanguage": "Shell",
-        "topics": [
-          "kernelsu-module",
-          "kernelsu-next",
-          "magisk-module"
-        ],
-        "updatedAt": "2026-07-14T18:42:56Z",
-        "createdAt": "2024-10-26T04:47:22Z"
-      },
-      {
         "name": "Unreal_4.27_3D_Mesh_And_Texture_Injector",
         "nameWithOwner": "antoniomalheirs/Unreal_4.27_3D_Mesh_And_Texture_Injector",
         "description": null,
@@ -34468,6 +34468,6 @@
     ],
     "closedIssues": 1,
     "openIssues": 0,
-    "fetchedAt": 1796690607132
+    "fetchedAt": 1796769309573
   }
 }
