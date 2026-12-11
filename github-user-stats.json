@@ -9,111 +9,111 @@
   "twitterUsername": null,
   "websiteUrl": null,
   "createdAt": "2021-03-02T01:17:21Z",
-  "repoViews": 2565,
-  "linesOfCodeChanged": 4385166,
-  "linesAdded": 2725761,
-  "linesDeleted": 1659405,
-  "commitCount": 2655,
-  "totalCommits": 3279,
-  "totalPullRequests": 101,
+  "repoViews": 0,
+  "linesOfCodeChanged": 443848,
+  "linesAdded": 339753,
+  "linesDeleted": 104095,
+  "commitCount": 2335,
+  "totalCommits": 2918,
+  "totalPullRequests": 57,
   "totalPullRequestReviews": 0,
-  "codeByteTotal": 38388246,
+  "codeByteTotal": 43842969,
   "topLanguages": [
     {
       "languageName": "C#",
       "color": "#7355dd",
       "value": 34322019,
-      "percentage": 89.41
-    },
-    {
-      "languageName": "JavaScript",
-      "color": "#f1e05a",
-      "value": 770004,
-      "percentage": 2.01
+      "percentage": 78.28
     },
     {
       "languageName": "TypeScript",
       "color": "#3178c6",
-      "value": 755018,
-      "percentage": 1.97
+      "value": 6121734,
+      "percentage": 13.96
+    },
+    {
+      "languageName": "JavaScript",
+      "color": "#f1e05a",
+      "value": 825815,
+      "percentage": 1.88
     },
     {
       "languageName": "C++",
       "color": "#f34b7d",
       "value": 754052,
-      "percentage": 1.96
+      "percentage": 1.72
     },
     {
       "languageName": "EJS",
       "color": "#a91e50",
       "value": 477952,
-      "percentage": 1.25
+      "percentage": 1.09
     },
     {
       "languageName": "Python",
       "color": "#3572A5",
       "value": 366139,
-      "percentage": 0.95
+      "percentage": 0.84
     },
     {
       "languageName": "Shell",
       "color": "#89e051",
       "value": 205495,
-      "percentage": 0.54
+      "percentage": 0.47
     },
     {
       "languageName": "Java",
       "color": "#b07219",
       "value": 185027,
-      "percentage": 0.48
+      "percentage": 0.42
     },
     {
       "languageName": "HTML",
       "color": "#e34c26",
       "value": 129648,
-      "percentage": 0.34
+      "percentage": 0.3
     },
     {
       "languageName": "CSS",
       "color": "#663399",
-      "value": 84717,
-      "percentage": 0.22
+      "value": 116913,
+      "percentage": 0.27
     },
     {
       "languageName": "Astro",
       "color": "#ff5a03",
       "value": 81981,
-      "percentage": 0.21
+      "percentage": 0.19
     },
     {
       "languageName": "Objective-C",
       "color": "#438eff",
       "value": 46343,
-      "percentage": 0.12
+      "percentage": 0.11
     },
     {
       "languageName": "Rust",
       "color": "#dea584",
       "value": 40873,
-      "percentage": 0.11
+      "percentage": 0.09
     },
     {
       "languageName": "Cuda",
       "color": "#3A4E3A",
       "value": 35333,
-      "percentage": 0.09
+      "percentage": 0.08
     },
     {
       "languageName": "Batchfile",
       "color": "#C1F12E",
       "value": 30799,
-      "percentage": 0.08
+      "percentage": 0.07
     },
     {
       "languageName": "C",
       "color": "#555555",
       "value": 29124,
-      "percentage": 0.08
+      "percentage": 0.07
     },
     {
       "languageName": "ShaderLab",
@@ -137,7 +137,7 @@
       "languageName": "CMake",
       "color": "#DA3434",
       "value": 10906,
-      "percentage": 0.03
+      "percentage": 0.02
     },
     {
       "languageName": "GAP",
@@ -166,20 +166,20 @@
   ],
   "forkCount": 2,
   "starCount": 82,
-  "starsGiven": 4,
+  "starsGiven": 1,
   "followers": 12,
   "following": 8,
   "repositoriesContributedTo": 0,
   "discussionsStarted": 0,
   "discussionsAnswered": 2,
-  "totalContributions": 3438,
+  "totalContributions": 3031,
   "contributionStats": {
     "longestStreak": 487,
-    "currentStreak": 0,
-    "mostActiveDay": "Friday",
-    "averagePerDay": 1.63,
-    "averagePerWeek": 11.38,
-    "averagePerMonth": 48.79,
+    "currentStreak": 2,
+    "mostActiveDay": "Monday",
+    "averagePerDay": 1.43,
+    "averagePerWeek": 10.03,
+    "averagePerMonth": 42.99,
     "monthlyBreakdown": [
       {
         "month": "2021-03",
@@ -407,15 +407,15 @@
       },
       {
         "month": "2025-11",
-        "contributions": 178
+        "contributions": 122
       },
       {
         "month": "2025-12",
-        "contributions": 448
+        "contributions": 124
       },
       {
         "month": "2026-01",
-        "contributions": 185
+        "contributions": 149
       },
       {
         "month": "2026-02",
@@ -459,7 +459,7 @@
       },
       {
         "month": "2026-12",
-        "contributions": 32
+        "contributions": 41
       }
     ],
     "yearlyBreakdown": [
@@ -481,11 +481,11 @@
       },
       {
         "year": "2025",
-        "contributions": 1367
+        "contributions": 987
       },
       {
         "year": "2026",
-        "contributions": 1764
+        "contributions": 1737
       }
     ],
     "peakDay": {
@@ -494,28 +494,28 @@
     }
   },
   "repoStats": {
-    "totalRepos": 53,
-    "publicRepos": 41,
-    "privateRepos": 12,
+    "totalRepos": 51,
+    "publicRepos": 42,
+    "privateRepos": 9,
     "archivedRepos": 1,
     "forkedRepos": 0,
-    "originalRepos": 53,
-    "activeRepos": 31,
-    "reposWithStars": 30,
-    "reposCreatedThisYear": 19,
-    "averageStarsPerRepo": 1.6
+    "originalRepos": 51,
+    "activeRepos": 32,
+    "reposWithStars": 27,
+    "reposCreatedThisYear": 21,
+    "averageStarsPerRepo": 1.61
   },
   "computedStats": {
-    "totalRepos": 53,
-    "publicRepos": 41,
-    "privateRepos": 12,
+    "totalRepos": 51,
+    "publicRepos": 42,
+    "privateRepos": 9,
     "archivedRepos": 1,
     "forkedRepos": 0,
-    "originalRepos": 53,
-    "activeRepos": 31,
-    "reposWithStars": 30,
-    "reposCreatedThisYear": 19,
-    "averageStarsPerRepo": 1.6,
+    "originalRepos": 51,
+    "activeRepos": 32,
+    "reposWithStars": 27,
+    "reposCreatedThisYear": 21,
+    "averageStarsPerRepo": 1.61,
     "languageCount": 24,
     "primaryLanguage": "C#",
     "primaryLanguageThisYear": "TypeScript",
@@ -523,62 +523,62 @@
       {
         "languageName": "TypeScript",
         "color": "#3178c6",
-        "value": 755018,
-        "percentage": 18.23
+        "value": 6121734,
+        "percentage": 63.79
+      },
+      {
+        "languageName": "JavaScript",
+        "color": "#f1e05a",
+        "value": 761513,
+        "percentage": 7.94
       },
       {
         "languageName": "C++",
         "color": "#f34b7d",
         "value": 723632,
-        "percentage": 17.47
-      },
-      {
-        "languageName": "JavaScript",
-        "color": "#f1e05a",
-        "value": 705702,
-        "percentage": 17.04
+        "percentage": 7.54
       },
       {
         "languageName": "EJS",
         "color": "#a91e50",
         "value": 477952,
-        "percentage": 11.54
+        "percentage": 4.98
       },
       {
         "languageName": "C#",
         "color": "#7355dd",
         "value": 408970,
-        "percentage": 9.88
+        "percentage": 4.26
       },
       {
         "languageName": "Python",
         "color": "#3572A5",
         "value": 361406,
-        "percentage": 8.73
+        "percentage": 3.77
       },
       {
         "languageName": "Shell",
         "color": "#89e051",
         "value": 205495,
-        "percentage": 4.96
+        "percentage": 2.14
       },
       {
         "languageName": "HTML",
         "color": "#e34c26",
         "value": 129648,
-        "percentage": 3.13
+        "percentage": 1.35
       },
       {
         "languageName": "CSS",
         "color": "#663399",
-        "value": 84646,
-        "percentage": 2.04
+        "value": 116842,
+        "percentage": 1.22
       },
       {
         "languageName": "Astro",
         "color": "#ff5a03",
         "value": 81981,
-        "percentage": 1.98
+        "percentage": 0.85
       }
     ],
     "totalTopics": 30,
@@ -696,23 +696,23 @@
       "the-outlast-trials",
       "webapp"
     ],
-    "contributionsThisYear": 1764,
-    "contributionsLastYear": 1367,
-    "yearOverYearGrowth": 29.04,
+    "contributionsThisYear": 1737,
+    "contributionsLastYear": 987,
+    "yearOverYearGrowth": 75.99,
     "mostProductiveMonth": {
       "month": "2025-08",
       "contributions": 476
     }
   },
   "contributionsCollection": {
-    "totalCommitContributions": 3279,
+    "totalCommitContributions": 2918,
     "restrictedContributionsCount": 0,
     "totalIssueContributions": 1,
-    "totalRepositoryContributions": 52,
-    "totalPullRequestContributions": 101,
+    "totalRepositoryContributions": 50,
+    "totalPullRequestContributions": 57,
     "totalPullRequestReviewContributions": 0,
     "contributionCalendar": {
-      "totalContributions": 3438,
+      "totalContributions": 3031,
       "weeks": [
         {
           "contributionDays": [
@@ -8593,11 +8593,11 @@
               "date": "2025-11-13"
             },
             {
-              "contributionCount": 17,
+              "contributionCount": 4,
               "date": "2025-11-14"
             },
             {
-              "contributionCount": 8,
+              "contributionCount": 5,
               "date": "2025-11-15"
             }
           ]
@@ -8605,15 +8605,15 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 9,
+              "contributionCount": 4,
               "date": "2025-11-16"
             },
             {
-              "contributionCount": 7,
+              "contributionCount": 4,
               "date": "2025-11-17"
             },
             {
-              "contributionCount": 7,
+              "contributionCount": 4,
               "date": "2025-11-18"
             },
             {
@@ -8621,15 +8621,15 @@
               "date": "2025-11-19"
             },
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2025-11-20"
             },
             {
-              "contributionCount": 7,
+              "contributionCount": 4,
               "date": "2025-11-21"
             },
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2025-11-22"
             }
           ]
@@ -8637,23 +8637,23 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 9,
+              "contributionCount": 4,
               "date": "2025-11-23"
             },
             {
-              "contributionCount": 11,
+              "contributionCount": 4,
               "date": "2025-11-24"
             },
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2025-11-25"
             },
             {
-              "contributionCount": 10,
+              "contributionCount": 4,
               "date": "2025-11-26"
             },
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2025-11-27"
             },
             {
@@ -8673,19 +8673,19 @@
               "date": "2025-11-30"
             },
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2025-12-01"
             },
             {
-              "contributionCount": 5,
+              "contributionCount": 4,
               "date": "2025-12-02"
             },
             {
-              "contributionCount": 11,
+              "contributionCount": 4,
               "date": "2025-12-03"
             },
             {
-              "contributionCount": 7,
+              "contributionCount": 4,
               "date": "2025-12-04"
             },
             {
@@ -8693,7 +8693,7 @@
               "date": "2025-12-05"
             },
             {
-              "contributionCount": 8,
+              "contributionCount": 4,
               "date": "2025-12-06"
             }
           ]
@@ -8701,11 +8701,11 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 32,
+              "contributionCount": 4,
               "date": "2025-12-07"
             },
             {
-              "contributionCount": 5,
+              "contributionCount": 4,
               "date": "2025-12-08"
             },
             {
@@ -8713,15 +8713,15 @@
               "date": "2025-12-09"
             },
             {
-              "contributionCount": 56,
+              "contributionCount": 4,
               "date": "2025-12-10"
             },
             {
-              "contributionCount": 49,
+              "contributionCount": 4,
               "date": "2025-12-11"
             },
             {
-              "contributionCount": 78,
+              "contributionCount": 4,
               "date": "2025-12-12"
             },
             {
@@ -8757,7 +8757,7 @@
               "date": "2025-12-19"
             },
             {
-              "contributionCount": 34,
+              "contributionCount": 4,
               "date": "2025-12-20"
             }
           ]
@@ -8765,31 +8765,31 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 14,
+              "contributionCount": 4,
               "date": "2025-12-21"
             },
             {
-              "contributionCount": 9,
+              "contributionCount": 4,
               "date": "2025-12-22"
             },
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2025-12-23"
             },
             {
-              "contributionCount": 18,
+              "contributionCount": 4,
               "date": "2025-12-24"
             },
             {
-              "contributionCount": 8,
+              "contributionCount": 4,
               "date": "2025-12-25"
             },
             {
-              "contributionCount": 9,
+              "contributionCount": 4,
               "date": "2025-12-26"
             },
             {
-              "contributionCount": 19,
+              "contributionCount": 4,
               "date": "2025-12-27"
             }
           ]
@@ -8797,23 +8797,23 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 5,
+              "contributionCount": 4,
               "date": "2025-12-28"
             },
             {
-              "contributionCount": 8,
+              "contributionCount": 4,
               "date": "2025-12-29"
             },
             {
-              "contributionCount": 5,
+              "contributionCount": 4,
               "date": "2025-12-30"
             },
             {
-              "contributionCount": 20,
+              "contributionCount": 4,
               "date": "2025-12-31"
             },
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2026-01-01"
             }
           ]
@@ -8821,15 +8821,15 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2026-01-01"
             },
             {
-              "contributionCount": 29,
+              "contributionCount": 4,
               "date": "2026-01-02"
             },
             {
-              "contributionCount": 11,
+              "contributionCount": 4,
               "date": "2026-01-03"
             }
           ]
@@ -10389,8 +10389,12 @@
               "date": "2026-12-09"
             },
             {
-              "contributionCount": 0,
+              "contributionCount": 4,
               "date": "2026-12-10"
+            },
+            {
+              "contributionCount": 5,
+              "date": "2026-12-11"
             }
           ]
         }
@@ -10572,9 +10576,9 @@
   ],
   "closedIssues": 1,
   "openIssues": 0,
-  "fetchedAt": 1796866874615,
+  "fetchedAt": 1796963903229,
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T01:41:14.615Z",
+  "generatedAt": "2026-12-11T04:38:23.229Z",
   "profile": {
     "name": "Antônio Malheiros",
     "login": "antoniomalheirs",
@@ -10590,15 +10594,15 @@
     "following": 8
   },
   "profileContributions": {
-    "totalContributions": 3438,
-    "totalCommitContributions": 3279,
+    "totalContributions": 3031,
+    "totalCommitContributions": 2918,
     "restrictedContributionsCount": 0,
     "totalIssueContributions": 1,
-    "totalRepositoryContributions": 52,
-    "totalPullRequestContributions": 101,
+    "totalRepositoryContributions": 50,
+    "totalPullRequestContributions": 57,
     "totalPullRequestReviewContributions": 0,
     "contributionCalendar": {
-      "totalContributions": 3438,
+      "totalContributions": 3031,
       "weeks": [
         {
           "contributionDays": [
@@ -18479,11 +18483,11 @@
               "date": "2025-11-13"
             },
             {
-              "contributionCount": 17,
+              "contributionCount": 4,
               "date": "2025-11-14"
             },
             {
-              "contributionCount": 8,
+              "contributionCount": 5,
               "date": "2025-11-15"
             }
           ]
@@ -18491,15 +18495,15 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 9,
+              "contributionCount": 4,
               "date": "2025-11-16"
             },
             {
-              "contributionCount": 7,
+              "contributionCount": 4,
               "date": "2025-11-17"
             },
             {
-              "contributionCount": 7,
+              "contributionCount": 4,
               "date": "2025-11-18"
             },
             {
@@ -18507,15 +18511,15 @@
               "date": "2025-11-19"
             },
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2025-11-20"
             },
             {
-              "contributionCount": 7,
+              "contributionCount": 4,
               "date": "2025-11-21"
             },
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2025-11-22"
             }
           ]
@@ -18523,23 +18527,23 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 9,
+              "contributionCount": 4,
               "date": "2025-11-23"
             },
             {
-              "contributionCount": 11,
+              "contributionCount": 4,
               "date": "2025-11-24"
             },
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2025-11-25"
             },
             {
-              "contributionCount": 10,
+              "contributionCount": 4,
               "date": "2025-11-26"
             },
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2025-11-27"
             },
             {
@@ -18559,19 +18563,19 @@
               "date": "2025-11-30"
             },
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2025-12-01"
             },
             {
-              "contributionCount": 5,
+              "contributionCount": 4,
               "date": "2025-12-02"
             },
             {
-              "contributionCount": 11,
+              "contributionCount": 4,
               "date": "2025-12-03"
             },
             {
-              "contributionCount": 7,
+              "contributionCount": 4,
               "date": "2025-12-04"
             },
             {
@@ -18579,7 +18583,7 @@
               "date": "2025-12-05"
             },
             {
-              "contributionCount": 8,
+              "contributionCount": 4,
               "date": "2025-12-06"
             }
           ]
@@ -18587,11 +18591,11 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 32,
+              "contributionCount": 4,
               "date": "2025-12-07"
             },
             {
-              "contributionCount": 5,
+              "contributionCount": 4,
               "date": "2025-12-08"
             },
             {
@@ -18599,15 +18603,15 @@
               "date": "2025-12-09"
             },
             {
-              "contributionCount": 56,
+              "contributionCount": 4,
               "date": "2025-12-10"
             },
             {
-              "contributionCount": 49,
+              "contributionCount": 4,
               "date": "2025-12-11"
             },
             {
-              "contributionCount": 78,
+              "contributionCount": 4,
               "date": "2025-12-12"
             },
             {
@@ -18643,7 +18647,7 @@
               "date": "2025-12-19"
             },
             {
-              "contributionCount": 34,
+              "contributionCount": 4,
               "date": "2025-12-20"
             }
           ]
@@ -18651,31 +18655,31 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 14,
+              "contributionCount": 4,
               "date": "2025-12-21"
             },
             {
-              "contributionCount": 9,
+              "contributionCount": 4,
               "date": "2025-12-22"
             },
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2025-12-23"
             },
             {
-              "contributionCount": 18,
+              "contributionCount": 4,
               "date": "2025-12-24"
             },
             {
-              "contributionCount": 8,
+              "contributionCount": 4,
               "date": "2025-12-25"
             },
             {
-              "contributionCount": 9,
+              "contributionCount": 4,
               "date": "2025-12-26"
             },
             {
-              "contributionCount": 19,
+              "contributionCount": 4,
               "date": "2025-12-27"
             }
           ]
@@ -18683,23 +18687,23 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 5,
+              "contributionCount": 4,
               "date": "2025-12-28"
             },
             {
-              "contributionCount": 8,
+              "contributionCount": 4,
               "date": "2025-12-29"
             },
             {
-              "contributionCount": 5,
+              "contributionCount": 4,
               "date": "2025-12-30"
             },
             {
-              "contributionCount": 20,
+              "contributionCount": 4,
               "date": "2025-12-31"
             },
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2026-01-01"
             }
           ]
@@ -18707,15 +18711,15 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 6,
+              "contributionCount": 4,
               "date": "2026-01-01"
             },
             {
-              "contributionCount": 29,
+              "contributionCount": 4,
               "date": "2026-01-02"
             },
             {
-              "contributionCount": 11,
+              "contributionCount": 4,
               "date": "2026-01-03"
             }
           ]
@@ -20275,8 +20279,12 @@
               "date": "2026-12-09"
             },
             {
-              "contributionCount": 0,
+              "contributionCount": 4,
               "date": "2026-12-10"
+            },
+            {
+              "contributionCount": 5,
+              "date": "2026-12-11"
             }
           ]
         }
@@ -20284,11 +20292,11 @@
     },
     "stats": {
       "longestStreak": 487,
-      "currentStreak": 0,
-      "mostActiveDay": "Friday",
-      "averagePerDay": 1.63,
-      "averagePerWeek": 11.38,
-      "averagePerMonth": 48.79,
+      "currentStreak": 2,
+      "mostActiveDay": "Monday",
+      "averagePerDay": 1.43,
+      "averagePerWeek": 10.03,
+      "averagePerMonth": 42.99,
       "monthlyBreakdown": [
         {
           "month": "2021-03",
@@ -20516,15 +20524,15 @@
         },
         {
           "month": "2025-11",
-          "contributions": 178
+          "contributions": 122
         },
         {
           "month": "2025-12",
-          "contributions": 448
+          "contributions": 124
         },
         {
           "month": "2026-01",
-          "contributions": 185
+          "contributions": 149
         },
         {
           "month": "2026-02",
@@ -20568,7 +20576,7 @@
         },
         {
           "month": "2026-12",
-          "contributions": 32
+          "contributions": 41
         }
       ],
       "yearlyBreakdown": [
@@ -20590,11 +20598,11 @@
         },
         {
           "year": "2025",
-          "contributions": 1367
+          "contributions": 987
         },
         {
           "year": "2026",
-          "contributions": 1764
+          "contributions": 1737
         }
       ],
       "peakDay": {
@@ -20603,6 +20611,18 @@
       }
     },
     "repositoryContributions": [
+      {
+        "repositoryId": "R_kgDOWPBDUQ",
+        "nameWithOwner": "antoniomalheirs/AlphaFit",
+        "owner": "antoniomalheirs",
+        "counts": {
+          "commits": 2,
+          "issues": 0,
+          "pullRequests": 0,
+          "pullRequestReviews": 0,
+          "repositoryCreations": 1
+        }
+      },
       {
         "repositoryId": "R_kgDOSK1hog",
         "nameWithOwner": "antoniomalheirs/AndroidAuto_Systemizer",
@@ -20620,7 +20640,7 @@
         "nameWithOwner": "antoniomalheirs/antoniomalheirs",
         "owner": "antoniomalheirs",
         "counts": {
-          "commits": 2214,
+          "commits": 2218,
           "issues": 0,
           "pullRequests": 0,
           "pullRequestReviews": 0,
@@ -21111,15 +21131,71 @@
     }
   },
   "activity": {
-    "totalPullRequests": 101,
+    "totalPullRequests": 57,
     "openIssues": 0,
     "closedIssues": 1,
     "repositoriesContributedTo": 0,
     "discussionsStarted": 0,
     "discussionsAnswered": 2,
-    "starsGiven": 4
+    "starsGiven": 1
   },
   "repositories": [
+    {
+      "id": "R_kgDOWPBDUQ",
+      "name": "AlphaFit",
+      "nameWithOwner": "antoniomalheirs/AlphaFit",
+      "owner": "antoniomalheirs",
+      "ownerType": "User",
+      "description": null,
+      "url": "https://github.com/antoniomalheirs/AlphaFit",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": false,
+      "visibility": "PUBLIC",
+      "viewerPermission": "ADMIN",
+      "createdAt": "2026-12-11T03:35:05Z",
+      "updatedAt": "2026-12-11T03:51:48Z",
+      "pushedAt": "2026-12-11T03:51:42Z",
+      "defaultBranchOid": "49a4250ac5fd7a65d7b3cdc9446f810663786963",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "topics": [],
+      "languages": [
+        {
+          "languageName": "TypeScript",
+          "color": "#3178c6",
+          "value": 5366716,
+          "percentage": 98.39
+        },
+        {
+          "languageName": "JavaScript",
+          "color": "#f1e05a",
+          "value": 55811,
+          "percentage": 1.02
+        },
+        {
+          "languageName": "CSS",
+          "color": "#663399",
+          "value": 32196,
+          "percentage": 0.59
+        }
+      ],
+      "codeByteTotal": 5454723,
+      "sources": [
+        "profile-contribution",
+        "cache",
+        "owned"
+      ],
+      "contributionCounts": {
+        "commits": 2,
+        "issues": 0,
+        "pullRequests": 0,
+        "pullRequestReviews": 0,
+        "repositoryCreations": 1
+      },
+      "metadataFetchedAt": 1796963882068
+    },
     {
       "id": "R_kgDOSK1hog",
       "name": "AndroidAuto_Systemizer",
@@ -21166,7 +21242,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOJ-ZpuA",
@@ -21183,8 +21259,8 @@
       "viewerPermission": "ADMIN",
       "createdAt": "2023-07-22T07:31:09Z",
       "updatedAt": "2026-11-11T19:51:09Z",
-      "pushedAt": "2026-12-08T23:44:15Z",
-      "defaultBranchOid": "08a793829fbeaa0b7103a7643b731d8fa3c22e8b",
+      "pushedAt": "2026-12-10T03:14:54Z",
+      "defaultBranchOid": "890cf706b1dc9abdea53687c06665a3c340f6104",
       "stars": 2,
       "forks": 0,
       "primaryLanguage": "TypeScript",
@@ -21225,13 +21301,13 @@
         "owned"
       ],
       "contributionCounts": {
-        "commits": 2214,
+        "commits": 2218,
         "issues": 0,
         "pullRequests": 0,
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOKVzY6Q",
@@ -21275,7 +21351,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866837979
+      "metadataFetchedAt": 1796963876516
     },
     {
       "id": "R_kgDOJ6-mNg",
@@ -21322,7 +21398,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866842574
+      "metadataFetchedAt": 1796963881059
     },
     {
       "id": "R_kgDOJ8t5fA",
@@ -21369,7 +21445,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866842574
+      "metadataFetchedAt": 1796963881059
     },
     {
       "id": "R_kgDOND65Nw",
@@ -21423,7 +21499,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOPt0v-g",
@@ -21479,7 +21555,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOKDQ6Ow",
@@ -21523,7 +21599,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866837979
+      "metadataFetchedAt": 1796963876516
     },
     {
       "id": "R_kgDOPZuplQ",
@@ -21571,7 +21647,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866842574
+      "metadataFetchedAt": 1796963881059
     },
     {
       "id": "R_kgDOLDccIg",
@@ -21631,7 +21707,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOK_Ufjg",
@@ -21679,7 +21755,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOPg7HAA",
@@ -21733,7 +21809,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOLWqWhw",
@@ -21783,7 +21859,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866838937
+      "metadataFetchedAt": 1796963877498
     },
     {
       "id": "R_kgDORpzBKA",
@@ -21839,7 +21915,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOJ7xvEg",
@@ -21883,7 +21959,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866837979
+      "metadataFetchedAt": 1796963876516
     },
     {
       "id": "R_kgDOKMuhmg",
@@ -21961,7 +22037,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDORNSnqA",
@@ -22009,7 +22085,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDORNf4iw",
@@ -22069,7 +22145,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOJ7WO2w",
@@ -22116,7 +22192,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866837979
+      "metadataFetchedAt": 1796963876516
     },
     {
       "id": "R_kgDOTiqpPw",
@@ -22202,7 +22278,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOKNmj_g",
@@ -22246,7 +22322,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866837979
+      "metadataFetchedAt": 1796963876516
     },
     {
       "id": "R_kgDOKzTGUg",
@@ -22290,7 +22366,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866837979
+      "metadataFetchedAt": 1796963876516
     },
     {
       "id": "R_kgDOLlka5Q",
@@ -22337,7 +22413,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866842574
+      "metadataFetchedAt": 1796963881059
     },
     {
       "id": "R_kgDORPMM2g",
@@ -22397,7 +22473,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOKDOkjA",
@@ -22441,7 +22517,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866837979
+      "metadataFetchedAt": 1796963876516
     },
     {
       "id": "R_kgDOTdBBEw",
@@ -22491,7 +22567,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDORQn0Jw",
@@ -22535,7 +22611,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDORghEow",
@@ -22603,7 +22679,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOSMvhbw",
@@ -22647,7 +22723,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOTpEREA",
@@ -22688,7 +22764,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOTqfH4Q",
@@ -22729,7 +22805,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDORhTR_A",
@@ -22773,7 +22849,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOKj58BQ",
@@ -22817,7 +22893,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866837979
+      "metadataFetchedAt": 1796963876516
     },
     {
       "id": "R_kgDOJ7aqhw",
@@ -22861,7 +22937,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866837979
+      "metadataFetchedAt": 1796963876516
     },
     {
       "id": "R_kgDORlsAag",
@@ -22917,7 +22993,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOKGaz1g",
@@ -22961,7 +23037,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866837979
+      "metadataFetchedAt": 1796963876516
     },
     {
       "id": "R_kgDOM_wOBg",
@@ -23015,7 +23091,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDONGESeA",
@@ -23069,7 +23145,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOKVXCww",
@@ -23161,7 +23237,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866837979
+      "metadataFetchedAt": 1796963876516
     },
     {
       "id": "R_kgDOUAMWTA",
@@ -23211,7 +23287,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866845032
+      "metadataFetchedAt": 1796963882068
     },
     {
       "id": "R_kgDOPQmnvQ",
@@ -23259,109 +23335,109 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1796866842574
+      "metadataFetchedAt": 1796963881059
     }
   ],
   "repoMetrics": {
     "starCount": 82,
     "forkCount": 2,
-    "codeByteTotal": 38388246,
+    "codeByteTotal": 43842969,
     "topLanguages": [
       {
         "languageName": "C#",
         "color": "#7355dd",
         "value": 34322019,
-        "percentage": 89.41
-      },
-      {
-        "languageName": "JavaScript",
-        "color": "#f1e05a",
-        "value": 770004,
-        "percentage": 2.01
+        "percentage": 78.28
       },
       {
         "languageName": "TypeScript",
         "color": "#3178c6",
-        "value": 755018,
-        "percentage": 1.97
+        "value": 6121734,
+        "percentage": 13.96
+      },
+      {
+        "languageName": "JavaScript",
+        "color": "#f1e05a",
+        "value": 825815,
+        "percentage": 1.88
       },
       {
         "languageName": "C++",
         "color": "#f34b7d",
         "value": 754052,
-        "percentage": 1.96
+        "percentage": 1.72
       },
       {
         "languageName": "EJS",
         "color": "#a91e50",
         "value": 477952,
-        "percentage": 1.25
+        "percentage": 1.09
       },
       {
         "languageName": "Python",
         "color": "#3572A5",
         "value": 366139,
-        "percentage": 0.95
+        "percentage": 0.84
       },
       {
         "languageName": "Shell",
         "color": "#89e051",
         "value": 205495,
-        "percentage": 0.54
+        "percentage": 0.47
       },
       {
         "languageName": "Java",
         "color": "#b07219",
         "value": 185027,
-        "percentage": 0.48
+        "percentage": 0.42
       },
       {
         "languageName": "HTML",
         "color": "#e34c26",
         "value": 129648,
-        "percentage": 0.34
+        "percentage": 0.3
       },
       {
         "languageName": "CSS",
         "color": "#663399",
-        "value": 84717,
-        "percentage": 0.22
+        "value": 116913,
+        "percentage": 0.27
       },
       {
         "languageName": "Astro",
         "color": "#ff5a03",
         "value": 81981,
-        "percentage": 0.21
+        "percentage": 0.19
       },
       {
         "languageName": "Objective-C",
         "color": "#438eff",
         "value": 46343,
-        "percentage": 0.12
+        "percentage": 0.11
       },
       {
         "languageName": "Rust",
         "color": "#dea584",
         "value": 40873,
-        "percentage": 0.11
+        "percentage": 0.09
       },
       {
         "languageName": "Cuda",
         "color": "#3A4E3A",
         "value": 35333,
-        "percentage": 0.09
+        "percentage": 0.08
       },
       {
         "languageName": "Batchfile",
         "color": "#C1F12E",
         "value": 30799,
-        "percentage": 0.08
+        "percentage": 0.07
       },
       {
         "languageName": "C",
         "color": "#555555",
         "value": 29124,
-        "percentage": 0.08
+        "percentage": 0.07
       },
       {
         "languageName": "ShaderLab",
@@ -23385,7 +23461,7 @@
         "languageName": "CMake",
         "color": "#DA3434",
         "value": 10906,
-        "percentage": 0.03
+        "percentage": 0.02
       },
       {
         "languageName": "GAP",
@@ -23495,44 +23571,44 @@
       }
     ],
     "contributorStats": {
-      "totalCommits": 2655,
-      "linesAdded": 2725761,
-      "linesDeleted": 1659405,
-      "linesOfCodeChanged": 4385166,
-      "reposCompleted": 37,
+      "totalCommits": 2335,
+      "linesAdded": 339753,
+      "linesDeleted": 104095,
+      "linesOfCodeChanged": 443848,
+      "reposCompleted": 11,
       "reposPending": 0,
-      "reposFailed": 4
+      "reposFailed": 31
     },
     "traffic": {
-      "repoViews": 2565,
-      "repoViewUniques": 1165,
-      "reposCompleted": 41,
+      "repoViews": 0,
+      "repoViewUniques": 0,
+      "reposCompleted": 1,
       "reposPending": 0,
-      "reposFailed": 0
+      "reposFailed": 41
     },
     "repoStats": {
-      "totalRepos": 53,
-      "publicRepos": 41,
-      "privateRepos": 12,
+      "totalRepos": 51,
+      "publicRepos": 42,
+      "privateRepos": 9,
       "archivedRepos": 1,
       "forkedRepos": 0,
-      "originalRepos": 53,
-      "activeRepos": 31,
-      "reposWithStars": 30,
-      "reposCreatedThisYear": 19,
-      "averageStarsPerRepo": 1.6
+      "originalRepos": 51,
+      "activeRepos": 32,
+      "reposWithStars": 27,
+      "reposCreatedThisYear": 21,
+      "averageStarsPerRepo": 1.61
     },
     "computedStats": {
-      "totalRepos": 53,
-      "publicRepos": 41,
-      "privateRepos": 12,
+      "totalRepos": 51,
+      "publicRepos": 42,
+      "privateRepos": 9,
       "archivedRepos": 1,
       "forkedRepos": 0,
-      "originalRepos": 53,
-      "activeRepos": 31,
-      "reposWithStars": 30,
-      "reposCreatedThisYear": 19,
-      "averageStarsPerRepo": 1.6,
+      "originalRepos": 51,
+      "activeRepos": 32,
+      "reposWithStars": 27,
+      "reposCreatedThisYear": 21,
+      "averageStarsPerRepo": 1.61,
       "languageCount": 24,
       "primaryLanguage": "C#",
       "primaryLanguageThisYear": "TypeScript",
@@ -23540,62 +23616,62 @@
         {
           "languageName": "TypeScript",
           "color": "#3178c6",
-          "value": 755018,
-          "percentage": 18.23
+          "value": 6121734,
+          "percentage": 63.79
+        },
+        {
+          "languageName": "JavaScript",
+          "color": "#f1e05a",
+          "value": 761513,
+          "percentage": 7.94
         },
         {
           "languageName": "C++",
           "color": "#f34b7d",
           "value": 723632,
-          "percentage": 17.47
-        },
-        {
-          "languageName": "JavaScript",
-          "color": "#f1e05a",
-          "value": 705702,
-          "percentage": 17.04
+          "percentage": 7.54
         },
         {
           "languageName": "EJS",
           "color": "#a91e50",
           "value": 477952,
-          "percentage": 11.54
+          "percentage": 4.98
         },
         {
           "languageName": "C#",
           "color": "#7355dd",
           "value": 408970,
-          "percentage": 9.88
+          "percentage": 4.26
         },
         {
           "languageName": "Python",
           "color": "#3572A5",
           "value": 361406,
-          "percentage": 8.73
+          "percentage": 3.77
         },
         {
           "languageName": "Shell",
           "color": "#89e051",
           "value": 205495,
-          "percentage": 4.96
+          "percentage": 2.14
         },
         {
           "languageName": "HTML",
           "color": "#e34c26",
           "value": 129648,
-          "percentage": 3.13
+          "percentage": 1.35
         },
         {
           "languageName": "CSS",
           "color": "#663399",
-          "value": 84646,
-          "percentage": 2.04
+          "value": 116842,
+          "percentage": 1.22
         },
         {
           "languageName": "Astro",
           "color": "#ff5a03",
           "value": 81981,
-          "percentage": 1.98
+          "percentage": 0.85
         }
       ],
       "totalTopics": 30,
@@ -23713,9 +23789,9 @@
         "the-outlast-trials",
         "webapp"
       ],
-      "contributionsThisYear": 1764,
-      "contributionsLastYear": 1367,
-      "yearOverYearGrowth": 29.04,
+      "contributionsThisYear": 1737,
+      "contributionsLastYear": 987,
+      "yearOverYearGrowth": 75.99,
       "mostProductiveMonth": {
         "month": "2025-08",
         "contributions": 476
@@ -23726,57 +23802,57 @@
     "readmeSummary": {
       "name": "Antônio Malheiros",
       "username": "antoniomalheirs",
-      "totalContributions": 3438,
-      "currentStreak": 0,
+      "totalContributions": 3031,
+      "currentStreak": 2,
       "longestStreak": 487,
       "topLanguages": [
         {
           "languageName": "C#",
           "color": "#7355dd",
           "value": 34322019,
-          "percentage": 89.41
-        },
-        {
-          "languageName": "JavaScript",
-          "color": "#f1e05a",
-          "value": 770004,
-          "percentage": 2.01
+          "percentage": 78.28
         },
         {
           "languageName": "TypeScript",
           "color": "#3178c6",
-          "value": 755018,
-          "percentage": 1.97
+          "value": 6121734,
+          "percentage": 13.96
+        },
+        {
+          "languageName": "JavaScript",
+          "color": "#f1e05a",
+          "value": 825815,
+          "percentage": 1.88
         },
         {
           "languageName": "C++",
           "color": "#f34b7d",
           "value": 754052,
-          "percentage": 1.96
+          "percentage": 1.72
         },
         {
           "languageName": "EJS",
           "color": "#a91e50",
           "value": 477952,
-          "percentage": 1.25
+          "percentage": 1.09
         }
       ],
       "starsReceived": 82,
       "forksReceived": 2,
-      "activeRepos": 31,
-      "refreshedAt": "2026-12-10T01:41:14.615Z",
+      "activeRepos": 32,
+      "refreshedAt": "2026-12-11T04:38:23.229Z",
       "complete": false
     },
     "cards": [
       {
         "id": "total-contributions",
         "label": "Total contributions",
-        "value": "3.4K"
+        "value": "3.0K"
       },
       {
         "id": "current-streak",
         "label": "Current streak",
-        "value": "0 days"
+        "value": "2 days"
       },
       {
         "id": "languages",
@@ -23787,7 +23863,7 @@
       {
         "id": "code-volume",
         "label": "Code volume",
-        "value": "36.6 MB"
+        "value": "41.8 MB"
       },
       {
         "id": "stars",
@@ -23814,11 +23890,11 @@
       },
       {
         "period": "2025",
-        "contributions": 1367
+        "contributions": 987
       },
       {
         "period": "2026",
-        "contributions": 1764
+        "contributions": 1737
       }
     ],
     "highlights": [
@@ -23838,7 +23914,7 @@
         "id": "top-language",
         "label": "Top language",
         "value": "C#",
-        "detail": "89.41%"
+        "detail": "78.28%"
       }
     ],
     "remotion": {
@@ -23852,14 +23928,14 @@
         {
           "id": "contributions",
           "title": "Contribution history",
-          "metric": "3.4K",
+          "metric": "3.0K",
           "supportingText": "487 day longest streak"
         },
         {
           "id": "repositories",
           "title": "Repository footprint",
-          "metric": 53,
-          "supportingText": "31 active this year"
+          "metric": 51,
+          "supportingText": "32 active this year"
         },
         {
           "id": "languages",
@@ -23873,14 +23949,14 @@
   "privacy": {
     "privateRepositoryDetailsIncluded": false,
     "privateCacheDetailsIncluded": false,
-    "redactedPrivateRepositories": 12,
-    "redactedRepositoryContributions": 12,
+    "redactedPrivateRepositories": 9,
+    "redactedRepositoryContributions": 9,
     "redactedOptionalMetrics": 0
   },
   "collectionStatus": {
-    "startedAt": 1796866832524,
-    "finishedAt": 1796866874615,
-    "durationMs": 42091,
+    "startedAt": 1796963870805,
+    "finishedAt": 1796963903229,
+    "durationMs": 32424,
     "coreComplete": true,
     "complete": false,
     "cache": {
@@ -23888,33 +23964,33 @@
       "volatilePath": ".github-profile-stats/volatile-cache.json",
       "contributionYearsFromCache": 0,
       "contributionYearsFetched": 6,
-      "repositoriesFromCache": 41,
-      "repositoriesFetched": 12
+      "repositoriesFromCache": 42,
+      "repositoriesFetched": 9
     },
     "backfill": {
       "enabled": true,
-      "completedThisRun": 78,
+      "completedThisRun": 12,
       "pending": 0,
-      "failedThisRun": 4,
+      "failedThisRun": 72,
       "skippedThisRun": 0
     },
     "rateLimit": {
       "graphql": {
         "limit": 5000,
-        "remaining": 4979,
-        "used": 21,
-        "resetAt": "2026-12-10T02:40:32Z"
+        "remaining": 4984,
+        "used": 16,
+        "resetAt": "2026-12-11T05:37:51Z"
       },
       "rest": {
         "limit": 5000,
-        "remaining": 4880,
-        "used": 120,
-        "resetAt": "2026-12-10T02:40:53.000Z"
+        "remaining": 4964,
+        "used": 36,
+        "resetAt": "2026-12-11T04:59:49.000Z"
       }
     },
     "warnings": [
-      "Private repository details redacted: 12 repositories",
-      "Private repository contribution details redacted: 12 repositories"
+      "Private repository details redacted: 9 repositories",
+      "Private repository contribution details redacted: 9 repositories"
     ],
     "errors": []
   },
@@ -23929,111 +24005,111 @@
     "twitterUsername": null,
     "websiteUrl": null,
     "createdAt": "2021-03-02T01:17:21Z",
-    "repoViews": 2565,
-    "linesOfCodeChanged": 4385166,
-    "linesAdded": 2725761,
-    "linesDeleted": 1659405,
-    "commitCount": 2655,
-    "totalCommits": 3279,
-    "totalPullRequests": 101,
+    "repoViews": 0,
+    "linesOfCodeChanged": 443848,
+    "linesAdded": 339753,
+    "linesDeleted": 104095,
+    "commitCount": 2335,
+    "totalCommits": 2918,
+    "totalPullRequests": 57,
     "totalPullRequestReviews": 0,
-    "codeByteTotal": 38388246,
+    "codeByteTotal": 43842969,
     "topLanguages": [
       {
         "languageName": "C#",
         "color": "#7355dd",
         "value": 34322019,
-        "percentage": 89.41
-      },
-      {
-        "languageName": "JavaScript",
-        "color": "#f1e05a",
-        "value": 770004,
-        "percentage": 2.01
+        "percentage": 78.28
       },
       {
         "languageName": "TypeScript",
         "color": "#3178c6",
-        "value": 755018,
-        "percentage": 1.97
+        "value": 6121734,
+        "percentage": 13.96
+      },
+      {
+        "languageName": "JavaScript",
+        "color": "#f1e05a",
+        "value": 825815,
+        "percentage": 1.88
       },
       {
         "languageName": "C++",
         "color": "#f34b7d",
         "value": 754052,
-        "percentage": 1.96
+        "percentage": 1.72
       },
       {
         "languageName": "EJS",
         "color": "#a91e50",
         "value": 477952,
-        "percentage": 1.25
+        "percentage": 1.09
       },
       {
         "languageName": "Python",
         "color": "#3572A5",
         "value": 366139,
-        "percentage": 0.95
+        "percentage": 0.84
       },
       {
         "languageName": "Shell",
         "color": "#89e051",
         "value": 205495,
-        "percentage": 0.54
+        "percentage": 0.47
       },
       {
         "languageName": "Java",
         "color": "#b07219",
         "value": 185027,
-        "percentage": 0.48
+        "percentage": 0.42
       },
       {
         "languageName": "HTML",
         "color": "#e34c26",
         "value": 129648,
-        "percentage": 0.34
+        "percentage": 0.3
       },
       {
         "languageName": "CSS",
         "color": "#663399",
-        "value": 84717,
-        "percentage": 0.22
+        "value": 116913,
+        "percentage": 0.27
       },
       {
         "languageName": "Astro",
         "color": "#ff5a03",
         "value": 81981,
-        "percentage": 0.21
+        "percentage": 0.19
       },
       {
         "languageName": "Objective-C",
         "color": "#438eff",
         "value": 46343,
-        "percentage": 0.12
+        "percentage": 0.11
       },
       {
         "languageName": "Rust",
         "color": "#dea584",
         "value": 40873,
-        "percentage": 0.11
+        "percentage": 0.09
       },
       {
         "languageName": "Cuda",
         "color": "#3A4E3A",
         "value": 35333,
-        "percentage": 0.09
+        "percentage": 0.08
       },
       {
         "languageName": "Batchfile",
         "color": "#C1F12E",
         "value": 30799,
-        "percentage": 0.08
+        "percentage": 0.07
       },
       {
         "languageName": "C",
         "color": "#555555",
         "value": 29124,
-        "percentage": 0.08
+        "percentage": 0.07
       },
       {
         "languageName": "ShaderLab",
@@ -24057,7 +24133,7 @@
         "languageName": "CMake",
         "color": "#DA3434",
         "value": 10906,
-        "percentage": 0.03
+        "percentage": 0.02
       },
       {
         "languageName": "GAP",
@@ -24086,20 +24162,20 @@
     ],
     "forkCount": 2,
     "starCount": 82,
-    "starsGiven": 4,
+    "starsGiven": 1,
     "followers": 12,
     "following": 8,
     "repositoriesContributedTo": 0,
     "discussionsStarted": 0,
     "discussionsAnswered": 2,
-    "totalContributions": 3438,
+    "totalContributions": 3031,
     "contributionStats": {
       "longestStreak": 487,
-      "currentStreak": 0,
-      "mostActiveDay": "Friday",
-      "averagePerDay": 1.63,
-      "averagePerWeek": 11.38,
-      "averagePerMonth": 48.79,
+      "currentStreak": 2,
+      "mostActiveDay": "Monday",
+      "averagePerDay": 1.43,
+      "averagePerWeek": 10.03,
+      "averagePerMonth": 42.99,
       "monthlyBreakdown": [
         {
           "month": "2021-03",
@@ -24327,15 +24403,15 @@
         },
         {
           "month": "2025-11",
-          "contributions": 178
+          "contributions": 122
         },
         {
           "month": "2025-12",
-          "contributions": 448
+          "contributions": 124
         },
         {
           "month": "2026-01",
-          "contributions": 185
+          "contributions": 149
         },
         {
           "month": "2026-02",
@@ -24379,7 +24455,7 @@
         },
         {
           "month": "2026-12",
-          "contributions": 32
+          "contributions": 41
         }
       ],
       "yearlyBreakdown": [
@@ -24401,11 +24477,11 @@
         },
         {
           "year": "2025",
-          "contributions": 1367
+          "contributions": 987
         },
         {
           "year": "2026",
-          "contributions": 1764
+          "contributions": 1737
         }
       ],
       "peakDay": {
@@ -24414,28 +24490,28 @@
       }
     },
     "repoStats": {
-      "totalRepos": 53,
-      "publicRepos": 41,
-      "privateRepos": 12,
+      "totalRepos": 51,
+      "publicRepos": 42,
+      "privateRepos": 9,
       "archivedRepos": 1,
       "forkedRepos": 0,
-      "originalRepos": 53,
-      "activeRepos": 31,
-      "reposWithStars": 30,
-      "reposCreatedThisYear": 19,
-      "averageStarsPerRepo": 1.6
+      "originalRepos": 51,
+      "activeRepos": 32,
+      "reposWithStars": 27,
+      "reposCreatedThisYear": 21,
+      "averageStarsPerRepo": 1.61
     },
     "computedStats": {
-      "totalRepos": 53,
-      "publicRepos": 41,
-      "privateRepos": 12,
+      "totalRepos": 51,
+      "publicRepos": 42,
+      "privateRepos": 9,
       "archivedRepos": 1,
       "forkedRepos": 0,
-      "originalRepos": 53,
-      "activeRepos": 31,
-      "reposWithStars": 30,
-      "reposCreatedThisYear": 19,
-      "averageStarsPerRepo": 1.6,
+      "originalRepos": 51,
+      "activeRepos": 32,
+      "reposWithStars": 27,
+      "reposCreatedThisYear": 21,
+      "averageStarsPerRepo": 1.61,
       "languageCount": 24,
       "primaryLanguage": "C#",
       "primaryLanguageThisYear": "TypeScript",
@@ -24443,62 +24519,62 @@
         {
           "languageName": "TypeScript",
           "color": "#3178c6",
-          "value": 755018,
-          "percentage": 18.23
+          "value": 6121734,
+          "percentage": 63.79
+        },
+        {
+          "languageName": "JavaScript",
+          "color": "#f1e05a",
+          "value": 761513,
+          "percentage": 7.94
         },
         {
           "languageName": "C++",
           "color": "#f34b7d",
           "value": 723632,
-          "percentage": 17.47
-        },
-        {
-          "languageName": "JavaScript",
-          "color": "#f1e05a",
-          "value": 705702,
-          "percentage": 17.04
+          "percentage": 7.54
         },
         {
           "languageName": "EJS",
           "color": "#a91e50",
           "value": 477952,
-          "percentage": 11.54
+          "percentage": 4.98
         },
         {
           "languageName": "C#",
           "color": "#7355dd",
           "value": 408970,
-          "percentage": 9.88
+          "percentage": 4.26
         },
         {
           "languageName": "Python",
           "color": "#3572A5",
           "value": 361406,
-          "percentage": 8.73
+          "percentage": 3.77
         },
         {
           "languageName": "Shell",
           "color": "#89e051",
           "value": 205495,
-          "percentage": 4.96
+          "percentage": 2.14
         },
         {
           "languageName": "HTML",
           "color": "#e34c26",
           "value": 129648,
-          "percentage": 3.13
+          "percentage": 1.35
         },
         {
           "languageName": "CSS",
           "color": "#663399",
-          "value": 84646,
-          "percentage": 2.04
+          "value": 116842,
+          "percentage": 1.22
         },
         {
           "languageName": "Astro",
           "color": "#ff5a03",
           "value": 81981,
-          "percentage": 1.98
+          "percentage": 0.85
         }
       ],
       "totalTopics": 30,
@@ -24616,23 +24692,23 @@
         "the-outlast-trials",
         "webapp"
       ],
-      "contributionsThisYear": 1764,
-      "contributionsLastYear": 1367,
-      "yearOverYearGrowth": 29.04,
+      "contributionsThisYear": 1737,
+      "contributionsLastYear": 987,
+      "yearOverYearGrowth": 75.99,
       "mostProductiveMonth": {
         "month": "2025-08",
         "contributions": 476
       }
     },
     "contributionsCollection": {
-      "totalCommitContributions": 3279,
+      "totalCommitContributions": 2918,
       "restrictedContributionsCount": 0,
       "totalIssueContributions": 1,
-      "totalRepositoryContributions": 52,
-      "totalPullRequestContributions": 101,
+      "totalRepositoryContributions": 50,
+      "totalPullRequestContributions": 57,
       "totalPullRequestReviewContributions": 0,
       "contributionCalendar": {
-        "totalContributions": 3438,
+        "totalContributions": 3031,
         "weeks": [
           {
             "contributionDays": [
@@ -32513,11 +32589,11 @@
                 "date": "2025-11-13"
               },
               {
-                "contributionCount": 17,
+                "contributionCount": 4,
                 "date": "2025-11-14"
               },
               {
-                "contributionCount": 8,
+                "contributionCount": 5,
                 "date": "2025-11-15"
               }
             ]
@@ -32525,15 +32601,15 @@
           {
             "contributionDays": [
               {
-                "contributionCount": 9,
+                "contributionCount": 4,
                 "date": "2025-11-16"
               },
               {
-                "contributionCount": 7,
+                "contributionCount": 4,
                 "date": "2025-11-17"
               },
               {
-                "contributionCount": 7,
+                "contributionCount": 4,
                 "date": "2025-11-18"
               },
               {
@@ -32541,15 +32617,15 @@
                 "date": "2025-11-19"
               },
               {
-                "contributionCount": 6,
+                "contributionCount": 4,
                 "date": "2025-11-20"
               },
               {
-                "contributionCount": 7,
+                "contributionCount": 4,
                 "date": "2025-11-21"
               },
               {
-                "contributionCount": 6,
+                "contributionCount": 4,
                 "date": "2025-11-22"
               }
             ]
@@ -32557,23 +32633,23 @@
           {
             "contributionDays": [
               {
-                "contributionCount": 9,
+                "contributionCount": 4,
                 "date": "2025-11-23"
               },
               {
-                "contributionCount": 11,
+                "contributionCount": 4,
                 "date": "2025-11-24"
               },
               {
-                "contributionCount": 6,
+                "contributionCount": 4,
                 "date": "2025-11-25"
               },
               {
-                "contributionCount": 10,
+                "contributionCount": 4,
                 "date": "2025-11-26"
               },
               {
-                "contributionCount": 6,
+                "contributionCount": 4,
                 "date": "2025-11-27"
               },
               {
@@ -32593,19 +32669,19 @@
                 "date": "2025-11-30"
               },
               {
-                "contributionCount": 6,
+                "contributionCount": 4,
                 "date": "2025-12-01"
               },
               {
-                "contributionCount": 5,
+                "contributionCount": 4,
                 "date": "2025-12-02"
               },
               {
-                "contributionCount": 11,
+                "contributionCount": 4,
                 "date": "2025-12-03"
               },
               {
-                "contributionCount": 7,
+                "contributionCount": 4,
                 "date": "2025-12-04"
               },
               {
@@ -32613,7 +32689,7 @@
                 "date": "2025-12-05"
               },
               {
-                "contributionCount": 8,
+                "contributionCount": 4,
                 "date": "2025-12-06"
               }
             ]
@@ -32621,11 +32697,11 @@
           {
             "contributionDays": [
               {
-                "contributionCount": 32,
+                "contributionCount": 4,
                 "date": "2025-12-07"
               },
               {
-                "contributionCount": 5,
+                "contributionCount": 4,
                 "date": "2025-12-08"
               },
               {
@@ -32633,15 +32709,15 @@
                 "date": "2025-12-09"
               },
               {
-                "contributionCount": 56,
+                "contributionCount": 4,
                 "date": "2025-12-10"
               },
               {
-                "contributionCount": 49,
+                "contributionCount": 4,
                 "date": "2025-12-11"
               },
               {
-                "contributionCount": 78,
+                "contributionCount": 4,
                 "date": "2025-12-12"
               },
               {
@@ -32677,7 +32753,7 @@
                 "date": "2025-12-19"
               },
               {
-                "contributionCount": 34,
+                "contributionCount": 4,
                 "date": "2025-12-20"
               }
             ]
@@ -32685,31 +32761,31 @@
           {
             "contributionDays": [
               {
-                "contributionCount": 14,
+                "contributionCount": 4,
                 "date": "2025-12-21"
               },
               {
-                "contributionCount": 9,
+                "contributionCount": 4,
                 "date": "2025-12-22"
               },
               {
-                "contributionCount": 6,
+                "contributionCount": 4,
                 "date": "2025-12-23"
               },
               {
-                "contributionCount": 18,
+                "contributionCount": 4,
                 "date": "2025-12-24"
               },
               {
-                "contributionCount": 8,
+                "contributionCount": 4,
                 "date": "2025-12-25"
               },
               {
-                "contributionCount": 9,
+                "contributionCount": 4,
                 "date": "2025-12-26"
               },
               {
-                "contributionCount": 19,
+                "contributionCount": 4,
                 "date": "2025-12-27"
               }
             ]
@@ -32717,23 +32793,23 @@
           {
             "contributionDays": [
               {
-                "contributionCount": 5,
+                "contributionCount": 4,
                 "date": "2025-12-28"
               },
               {
-                "contributionCount": 8,
+                "contributionCount": 4,
                 "date": "2025-12-29"
               },
               {
-                "contributionCount": 5,
+                "contributionCount": 4,
                 "date": "2025-12-30"
               },
               {
-                "contributionCount": 20,
+                "contributionCount": 4,
                 "date": "2025-12-31"
               },
               {
-                "contributionCount": 6,
+                "contributionCount": 4,
                 "date": "2026-01-01"
               }
             ]
@@ -32741,15 +32817,15 @@
           {
             "contributionDays": [
               {
-                "contributionCount": 6,
+                "contributionCount": 4,
                 "date": "2026-01-01"
               },
               {
-                "contributionCount": 29,
+                "contributionCount": 4,
                 "date": "2026-01-02"
               },
               {
-                "contributionCount": 11,
+                "contributionCount": 4,
                 "date": "2026-01-03"
               }
             ]
@@ -34309,8 +34385,12 @@
                 "date": "2026-12-09"
               },
               {
-                "contributionCount": 0,
+                "contributionCount": 4,
                 "date": "2026-12-10"
+              },
+              {
+                "contributionCount": 5,
+                "date": "2026-12-11"
               }
             ]
           }
@@ -34492,6 +34572,6 @@
     ],
     "closedIssues": 1,
     "openIssues": 0,
-    "fetchedAt": 1796866874615
+    "fetchedAt": 1796963903229
   }
 }
