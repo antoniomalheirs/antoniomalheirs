@@ -9,12 +9,12 @@
   "twitterUsername": null,
   "websiteUrl": null,
   "createdAt": "2021-03-02T01:17:21Z",
-  "repoViews": 2774,
-  "linesOfCodeChanged": 225177,
-  "linesAdded": 134720,
-  "linesDeleted": 90457,
-  "commitCount": 2323,
-  "totalCommits": 2946,
+  "repoViews": 2664,
+  "linesOfCodeChanged": 4388680,
+  "linesAdded": 2727465,
+  "linesDeleted": 1661215,
+  "commitCount": 2687,
+  "totalCommits": 2950,
   "totalPullRequests": 57,
   "totalPullRequestReviews": 0,
   "codeByteTotal": 44627488,
@@ -172,14 +172,14 @@
   "repositoriesContributedTo": 0,
   "discussionsStarted": 0,
   "discussionsAnswered": 2,
-  "totalContributions": 3059,
+  "totalContributions": 3063,
   "contributionStats": {
     "longestStreak": 487,
     "currentStreak": 7,
     "mostActiveDay": "Monday",
     "averagePerDay": 1.44,
-    "averagePerWeek": 10.1,
-    "averagePerMonth": 43.29,
+    "averagePerWeek": 10.11,
+    "averagePerMonth": 43.32,
     "monthlyBreakdown": [
       {
         "month": "2021-03",
@@ -459,7 +459,7 @@
       },
       {
         "month": "2026-12",
-        "contributions": 69
+        "contributions": 73
       }
     ],
     "yearlyBreakdown": [
@@ -485,7 +485,7 @@
       },
       {
         "year": "2026",
-        "contributions": 1765
+        "contributions": 1769
       }
     ],
     "peakDay": {
@@ -696,23 +696,23 @@
       "the-outlast-trials",
       "webapp"
     ],
-    "contributionsThisYear": 1765,
+    "contributionsThisYear": 1769,
     "contributionsLastYear": 987,
-    "yearOverYearGrowth": 78.82,
+    "yearOverYearGrowth": 79.23,
     "mostProductiveMonth": {
       "month": "2025-08",
       "contributions": 476
     }
   },
   "contributionsCollection": {
-    "totalCommitContributions": 2946,
+    "totalCommitContributions": 2950,
     "restrictedContributionsCount": 0,
     "totalIssueContributions": 1,
     "totalRepositoryContributions": 50,
     "totalPullRequestContributions": 57,
     "totalPullRequestReviewContributions": 0,
     "contributionCalendar": {
-      "totalContributions": 3059,
+      "totalContributions": 3063,
       "weeks": [
         {
           "contributionDays": [
@@ -10417,8 +10417,12 @@
               "date": "2026-12-15"
             },
             {
-              "contributionCount": 4,
+              "contributionCount": 8,
               "date": "2026-12-16"
+            },
+            {
+              "contributionCount": 0,
+              "date": "2026-12-17"
             }
           ]
         }
@@ -10600,9 +10604,9 @@
   ],
   "closedIssues": 1,
   "openIssues": 0,
-  "fetchedAt": 1797452689801,
+  "fetchedAt": 1797527898491,
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T20:24:49.801Z",
+  "generatedAt": "2026-12-17T17:18:18.491Z",
   "profile": {
     "name": "Antônio Malheiros",
     "login": "antoniomalheirs",
@@ -10618,15 +10622,15 @@
     "following": 8
   },
   "profileContributions": {
-    "totalContributions": 3059,
-    "totalCommitContributions": 2946,
+    "totalContributions": 3063,
+    "totalCommitContributions": 2950,
     "restrictedContributionsCount": 0,
     "totalIssueContributions": 1,
     "totalRepositoryContributions": 50,
     "totalPullRequestContributions": 57,
     "totalPullRequestReviewContributions": 0,
     "contributionCalendar": {
-      "totalContributions": 3059,
+      "totalContributions": 3063,
       "weeks": [
         {
           "contributionDays": [
@@ -20331,8 +20335,12 @@
               "date": "2026-12-15"
             },
             {
-              "contributionCount": 4,
+              "contributionCount": 8,
               "date": "2026-12-16"
+            },
+            {
+              "contributionCount": 0,
+              "date": "2026-12-17"
             }
           ]
         }
@@ -20343,8 +20351,8 @@
       "currentStreak": 7,
       "mostActiveDay": "Monday",
       "averagePerDay": 1.44,
-      "averagePerWeek": 10.1,
-      "averagePerMonth": 43.29,
+      "averagePerWeek": 10.11,
+      "averagePerMonth": 43.32,
       "monthlyBreakdown": [
         {
           "month": "2021-03",
@@ -20624,7 +20632,7 @@
         },
         {
           "month": "2026-12",
-          "contributions": 69
+          "contributions": 73
         }
       ],
       "yearlyBreakdown": [
@@ -20650,7 +20658,7 @@
         },
         {
           "year": "2026",
-          "contributions": 1765
+          "contributions": 1769
         }
       ],
       "peakDay": {
@@ -20688,7 +20696,7 @@
         "nameWithOwner": "antoniomalheirs/antoniomalheirs",
         "owner": "antoniomalheirs",
         "counts": {
-          "commits": 2242,
+          "commits": 2246,
           "issues": 0,
           "pullRequests": 0,
           "pullRequestReviews": 0,
@@ -21248,7 +21256,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOSK1hog",
@@ -21296,7 +21304,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOJ-ZpuA",
@@ -21313,8 +21321,8 @@
       "viewerPermission": "ADMIN",
       "createdAt": "2023-07-22T07:31:09Z",
       "updatedAt": "2026-11-11T19:51:09Z",
-      "pushedAt": "2026-12-16T06:09:47Z",
-      "defaultBranchOid": "e32d9cbcc69ffd4d164b436cb620194aeda3fbd9",
+      "pushedAt": "2026-12-16T20:31:39Z",
+      "defaultBranchOid": "e952235fcac7ed65712bf17f7c62d03d0c64b00d",
       "stars": 2,
       "forks": 0,
       "primaryLanguage": "TypeScript",
@@ -21355,13 +21363,13 @@
         "owned"
       ],
       "contributionCounts": {
-        "commits": 2242,
+        "commits": 2246,
         "issues": 0,
         "pullRequests": 0,
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOKVzY6Q",
@@ -21405,7 +21413,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452664959
+      "metadataFetchedAt": 1797527858108
     },
     {
       "id": "R_kgDOJ6-mNg",
@@ -21452,7 +21460,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452669502
+      "metadataFetchedAt": 1797527862741
     },
     {
       "id": "R_kgDOJ8t5fA",
@@ -21499,7 +21507,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452669502
+      "metadataFetchedAt": 1797527862741
     },
     {
       "id": "R_kgDOND65Nw",
@@ -21553,7 +21561,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOPt0v-g",
@@ -21609,7 +21617,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOKDQ6Ow",
@@ -21653,7 +21661,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452664959
+      "metadataFetchedAt": 1797527858108
     },
     {
       "id": "R_kgDOPZuplQ",
@@ -21701,7 +21709,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452669502
+      "metadataFetchedAt": 1797527862741
     },
     {
       "id": "R_kgDOLDccIg",
@@ -21761,7 +21769,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOK_Ufjg",
@@ -21809,7 +21817,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOPg7HAA",
@@ -21863,7 +21871,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOLWqWhw",
@@ -21913,7 +21921,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452665981
+      "metadataFetchedAt": 1797527858966
     },
     {
       "id": "R_kgDORpzBKA",
@@ -21969,7 +21977,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOJ7xvEg",
@@ -22013,7 +22021,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452664959
+      "metadataFetchedAt": 1797527858108
     },
     {
       "id": "R_kgDOKMuhmg",
@@ -22091,7 +22099,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDORNSnqA",
@@ -22139,7 +22147,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDORNf4iw",
@@ -22199,7 +22207,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOJ7WO2w",
@@ -22246,7 +22254,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452664959
+      "metadataFetchedAt": 1797527858108
     },
     {
       "id": "R_kgDOTiqpPw",
@@ -22332,7 +22340,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOKNmj_g",
@@ -22376,7 +22384,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452664959
+      "metadataFetchedAt": 1797527858108
     },
     {
       "id": "R_kgDOKzTGUg",
@@ -22420,7 +22428,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452664959
+      "metadataFetchedAt": 1797527858108
     },
     {
       "id": "R_kgDOLlka5Q",
@@ -22467,7 +22475,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452669502
+      "metadataFetchedAt": 1797527862741
     },
     {
       "id": "R_kgDORPMM2g",
@@ -22527,7 +22535,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOKDOkjA",
@@ -22571,7 +22579,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452664959
+      "metadataFetchedAt": 1797527858108
     },
     {
       "id": "R_kgDOTdBBEw",
@@ -22621,7 +22629,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDORQn0Jw",
@@ -22665,7 +22673,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDORghEow",
@@ -22733,7 +22741,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOSMvhbw",
@@ -22777,7 +22785,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOTpEREA",
@@ -22818,7 +22826,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOTqfH4Q",
@@ -22859,7 +22867,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDORhTR_A",
@@ -22903,7 +22911,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOKj58BQ",
@@ -22947,7 +22955,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452664959
+      "metadataFetchedAt": 1797527858108
     },
     {
       "id": "R_kgDOJ7aqhw",
@@ -22991,7 +22999,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452664959
+      "metadataFetchedAt": 1797527858108
     },
     {
       "id": "R_kgDORlsAag",
@@ -23047,7 +23055,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOKGaz1g",
@@ -23091,7 +23099,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452664959
+      "metadataFetchedAt": 1797527858108
     },
     {
       "id": "R_kgDOM_wOBg",
@@ -23145,7 +23153,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDONGESeA",
@@ -23199,7 +23207,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOKVXCww",
@@ -23291,7 +23299,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452664959
+      "metadataFetchedAt": 1797527858108
     },
     {
       "id": "R_kgDOUAMWTA",
@@ -23341,7 +23349,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452670486
+      "metadataFetchedAt": 1797527863777
     },
     {
       "id": "R_kgDOPQmnvQ",
@@ -23389,7 +23397,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1797452669502
+      "metadataFetchedAt": 1797527862741
     }
   ],
   "repoMetrics": {
@@ -23625,20 +23633,20 @@
       }
     ],
     "contributorStats": {
-      "totalCommits": 2323,
-      "linesAdded": 134720,
-      "linesDeleted": 90457,
-      "linesOfCodeChanged": 225177,
-      "reposCompleted": 9,
+      "totalCommits": 2687,
+      "linesAdded": 2727465,
+      "linesDeleted": 1661215,
+      "linesOfCodeChanged": 4388680,
+      "reposCompleted": 37,
       "reposPending": 0,
-      "reposFailed": 33
+      "reposFailed": 5
     },
     "traffic": {
-      "repoViews": 2774,
-      "repoViewUniques": 1239,
-      "reposCompleted": 41,
+      "repoViews": 2664,
+      "repoViewUniques": 1222,
+      "reposCompleted": 42,
       "reposPending": 0,
-      "reposFailed": 1
+      "reposFailed": 0
     },
     "repoStats": {
       "totalRepos": 51,
@@ -23843,9 +23851,9 @@
         "the-outlast-trials",
         "webapp"
       ],
-      "contributionsThisYear": 1765,
+      "contributionsThisYear": 1769,
       "contributionsLastYear": 987,
-      "yearOverYearGrowth": 78.82,
+      "yearOverYearGrowth": 79.23,
       "mostProductiveMonth": {
         "month": "2025-08",
         "contributions": 476
@@ -23856,7 +23864,7 @@
     "readmeSummary": {
       "name": "Antônio Malheiros",
       "username": "antoniomalheirs",
-      "totalContributions": 3059,
+      "totalContributions": 3063,
       "currentStreak": 7,
       "longestStreak": 487,
       "topLanguages": [
@@ -23894,7 +23902,7 @@
       "starsReceived": 82,
       "forksReceived": 2,
       "activeRepos": 32,
-      "refreshedAt": "2026-12-16T20:24:49.801Z",
+      "refreshedAt": "2026-12-17T17:18:18.491Z",
       "complete": false
     },
     "cards": [
@@ -23948,7 +23956,7 @@
       },
       {
         "period": "2026",
-        "contributions": 1765
+        "contributions": 1769
       }
     ],
     "highlights": [
@@ -24008,9 +24016,9 @@
     "redactedOptionalMetrics": 0
   },
   "collectionStatus": {
-    "startedAt": 1797452659277,
-    "finishedAt": 1797452689801,
-    "durationMs": 30524,
+    "startedAt": 1797527852327,
+    "finishedAt": 1797527898491,
+    "durationMs": 46164,
     "coreComplete": true,
     "complete": false,
     "cache": {
@@ -24023,23 +24031,23 @@
     },
     "backfill": {
       "enabled": true,
-      "completedThisRun": 50,
+      "completedThisRun": 79,
       "pending": 0,
-      "failedThisRun": 34,
+      "failedThisRun": 5,
       "skippedThisRun": 0
     },
     "rateLimit": {
       "graphql": {
         "limit": 5000,
-        "remaining": 4997,
-        "used": 3,
-        "resetAt": "2026-12-16T21:24:20Z"
+        "remaining": 4979,
+        "used": 21,
+        "resetAt": "2026-12-17T17:55:18Z"
       },
       "rest": {
         "limit": 5000,
-        "remaining": 4948,
-        "used": 52,
-        "resetAt": "2026-12-16T21:24:44.000Z"
+        "remaining": 4878,
+        "used": 122,
+        "resetAt": "2026-12-17T18:17:57.000Z"
       }
     },
     "warnings": [
@@ -24059,12 +24067,12 @@
     "twitterUsername": null,
     "websiteUrl": null,
     "createdAt": "2021-03-02T01:17:21Z",
-    "repoViews": 2774,
-    "linesOfCodeChanged": 225177,
-    "linesAdded": 134720,
-    "linesDeleted": 90457,
-    "commitCount": 2323,
-    "totalCommits": 2946,
+    "repoViews": 2664,
+    "linesOfCodeChanged": 4388680,
+    "linesAdded": 2727465,
+    "linesDeleted": 1661215,
+    "commitCount": 2687,
+    "totalCommits": 2950,
     "totalPullRequests": 57,
     "totalPullRequestReviews": 0,
     "codeByteTotal": 44627488,
@@ -24222,14 +24230,14 @@
     "repositoriesContributedTo": 0,
     "discussionsStarted": 0,
     "discussionsAnswered": 2,
-    "totalContributions": 3059,
+    "totalContributions": 3063,
     "contributionStats": {
       "longestStreak": 487,
       "currentStreak": 7,
       "mostActiveDay": "Monday",
       "averagePerDay": 1.44,
-      "averagePerWeek": 10.1,
-      "averagePerMonth": 43.29,
+      "averagePerWeek": 10.11,
+      "averagePerMonth": 43.32,
       "monthlyBreakdown": [
         {
           "month": "2021-03",
@@ -24509,7 +24517,7 @@
         },
         {
           "month": "2026-12",
-          "contributions": 69
+          "contributions": 73
         }
       ],
       "yearlyBreakdown": [
@@ -24535,7 +24543,7 @@
         },
         {
           "year": "2026",
-          "contributions": 1765
+          "contributions": 1769
         }
       ],
       "peakDay": {
@@ -24746,23 +24754,23 @@
         "the-outlast-trials",
         "webapp"
       ],
-      "contributionsThisYear": 1765,
+      "contributionsThisYear": 1769,
       "contributionsLastYear": 987,
-      "yearOverYearGrowth": 78.82,
+      "yearOverYearGrowth": 79.23,
       "mostProductiveMonth": {
         "month": "2025-08",
         "contributions": 476
       }
     },
     "contributionsCollection": {
-      "totalCommitContributions": 2946,
+      "totalCommitContributions": 2950,
       "restrictedContributionsCount": 0,
       "totalIssueContributions": 1,
       "totalRepositoryContributions": 50,
       "totalPullRequestContributions": 57,
       "totalPullRequestReviewContributions": 0,
       "contributionCalendar": {
-        "totalContributions": 3059,
+        "totalContributions": 3063,
         "weeks": [
           {
             "contributionDays": [
@@ -34467,8 +34475,12 @@
                 "date": "2026-12-15"
               },
               {
-                "contributionCount": 4,
+                "contributionCount": 8,
                 "date": "2026-12-16"
+              },
+              {
+                "contributionCount": 0,
+                "date": "2026-12-17"
               }
             ]
           }
@@ -34650,6 +34662,6 @@
     ],
     "closedIssues": 1,
     "openIssues": 0,
-    "fetchedAt": 1797452689801
+    "fetchedAt": 1797527898491
   }
 }
